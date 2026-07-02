@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Playwrite+NZ:wght@100..400&display=swap"
+        rel="stylesheet">
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- 
+    Requirements:
+Your website must include the following sections:
+Navbar (Logo + Links + Responsive design)
+Hero Section (Main title + description + CTA button)
+About Section (Image + text side by side)
+Services Section (At least 3 service cards)
+Portfolio / Gallery (At least 4 images with hover effect)
+Contact Form (Name, Email, Message, Submit button)
+Footer
+    -->
+    <nav>
+        <h1>Fatma Abdelazim</h1>
+        <ul>
+            <li><a href="#hero">Hero</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="hero">
+            <h1>Hi, I'm Fatma Abdelazim</h1>
+            <h2>Frontend Developer</h2>
+            <p>I build modern, responsive, and user-friendly web applications with clean code and a focus on creating
+                great user experiences.</p>
+            <button><a href="https://drive.google.com/file/d/1HhX7cftzPrrLJ7Hcg5-8F0eHWtonEI5P/view?usp=sharing" target="_blank">View My Work</a></button>
+        </section>
+        <hr>
+        <h2>About Me</h2>
+
+        <section id="about">
+            <img src="images/7.jpg" alt="">
+            <div class="aboutMe">
+                <p>
+                    Hi! I'm Fatma Abdelazim, a Frontend Developer passionate about creating responsive and interactive
+                    web applications. </p>
+
+                <p>
+                    I graduated from the Faculty of Computers and Information and completed a 9-month Professional Web
+                    Development Diploma at ITI, where I gained hands-on experience in frontend and backend technologies.
+                </p>
+
+                <p>
+                    I enjoy turning ideas into modern, functional, and user-friendly websites while continuously
+                    learning new technologies.
+                </p>
+            </div>
+        </section>
+        <hr>
+        <h2>Services</h2>
+
+        <section id="services">
+
+            <div class="servicesCard">
+                <i class="fas fa-desktop"></i>
+                <h4>Web Development</h4>
+                <p>Building responsive and modern websites using HTML, CSS, JavaScript, Bootstrap and Angular.</p>
+            </div>
+            <div class="servicesCard">
+                <i class="fa-solid fa-puzzle-piece"></i>
+                <h4>Frontend Development</h4>
+                <p>Creating interactive and user-friendly interfaces with clean and maintainable code.</p>
+            </div>
+            <div class="servicesCard">
+                <i class="fa-solid fa-bolt"></i>
+                <h4>UI Implementation</h4>
+                <p>Converting UI/UX designs into responsive and pixel-perfect web pages.</p>
+            </div>
+            <div class="servicesCard">
+                <i class="fa-solid fa-wrench"></i>
+                <h4>Website Optimization</h4>
+                <p>Improving website performance, responsiveness, and user experience.</p>
+            </div>
+        </section>
+        <hr>
+        <h2>Portfolio</h2>
+
+        <section id="portfolio">
+
+            <div class="portfolioCard">
+                <img src="images/2.jpg" alt="">
+                <h5>Landing Page</h5>
+                <a href="">Live Demo</a>
+                <br>
+                <a href="">GitHub</a>
+            </div>
+                <div class="portfolioCard">
+                <img src="images/3.jpeg" alt="">
+                <h5>StrongerYou</h5>
+                <a href="https://github.com/FatmaAbdelazim/StrongerYou" target="_blank">Live Demo</a>
+                <br>
+                <a href="https://github.com/FatmaAbdelazim/StrongerYou" target="_blank">GitHub</a>
+            </div>
+                <div class="portfolioCard">
+                <img src="images/4.png" alt="">
+                <h5>Zaffa</h5>
+                <a href="https://github.com/FatmaAbdelazim/Zaffa" target="_blank">Live Demo</a>
+                <br>
+                <a href="https://github.com/FatmaAbdelazim/Zaffa" target="_blank">GitHub</a>
+            </div>
+                <div class="portfolioCard">
+                <img src="images/9.png" alt="">
+                <h5>Basmah</h5>
+                <a href="https://github.com/FatmaAbdelazim/Final_Project" target="_blank">Live Demo</a>
+                <br>
+                <a href="https://github.com/FatmaAbdelazim/Final_Project" target="_blank">GitHub</a>
+            </div>
+        </section>
+        <hr>
+        <h2>Contact</h2>
+
+        <section id="contact">
+
+            <form action="">
+               
+                 <div>
+                     <label for="name">Enter Name</label>
+                <input type="text" name="name">
+                 </div>
+                 <div>
+                          <label for="email">Enter Email</label>
+                <input type="email" name="email">
+                 </div>
+                 <div>
+                     <label for="message">Enter Message</label>
+                <textarea name="message"></textarea>
+                 </div>
+                
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        © 2026 Fatma Abdelazim
+              <div class="container">
+          <a href="https://www.linkedin.com/in/fatma-abdelazim-1b3a48289/" target="_blank"><i
+                        class="fa-brands fa-linkedin"></i></a>
+           <a href="https://github.com/FatmaAbdelazim" target="_blank"><i
+                        class="fa-brands fa-github"></i></a>
+            <a href="https://wa.me/201159014168" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+    </footer>
+</body>
+
+</html>
